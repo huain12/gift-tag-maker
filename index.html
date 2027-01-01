@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gift Tag Maker — Free Printable Gift Tags with To &amp; From | Tag &amp; Ribbon</title>
+<meta name="description" content="Design free printable gift tags with To, From and your message. Birthday, wedding and thank-you designs, print at home or download PDF and PNG.">
+<link rel="canonical" href="https://huain12.github.io/gift-tag-maker/">
+<meta property="og:type" content="website"><meta property="og:title" content="Gift Tag Maker — Free Printable Gift Tags with To &amp; From | Tag &amp; Ribbon">
+<meta property="og:description" content="Design free printable gift tags with To, From and your message. Birthday, wedding and thank-you designs, print at home or download PDF and PNG."><meta property="og:url" content="https://huain12.github.io/gift-tag-maker/">
+<meta property="og:image" content="https://huain12.github.io/gift-tag-maker/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5b2a3a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Gift Tag Maker","url":"https://huain12.github.io/gift-tag-maker/","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+</head><body>
+<header><div class="wrap"><div class="top">
+<a class="logo" href="index.html">Tag <span>&amp;</span> Ribbon</a>
+<button id="themeBtn" type="button">Dark / Light</button></div>
+<nav><a href="index.html">Gift Tag Maker</a><a href="printable-gift-tags.html">Printable Tags</a><a href="birthday-gift-tags.html">Birthday</a><a href="wedding-gift-tags.html">Wedding</a><a href="how-to.html">How To</a></nav></div></header>
+<main class="wrap"><h1>Gift Tag Maker</h1>
+<p class="lede">Type a name, pick a design, and print a full sheet of gift tags in minutes — no sign-up, no design software, no cost.</p>
+<div class="tool" id="tool">
+<div class="presets"><strong>Start with:</strong>
+<button type="button" data-preset="birthday">Birthday</button>
+<button type="button" data-preset="wedding">Wedding</button>
+<button type="button" data-preset="baby">Baby shower</button>
+<button type="button" data-preset="thanks">Thank you</button>
+<button type="button" data-preset="blank">Blank tags</button></div>
+<label for="tags">Your tags — one per line: To | From | Message</label>
+<textarea id="tags">To: Emma | From: Aunt Sara | Happy Birthday!
+To: Liam | From: Mum &amp; Dad | Have a great day!
+To: Ava | From: Noah | Wishing you cake and confetti
+To: Mia | From: Grandma | With lots of love</textarea>
+<div class="grid">
+<div><label for="theme">Design</label><select id="theme">
+<option value="blush">Blush &amp; Gold</option><option value="sage">Sage Garden</option>
+<option value="navy">Navy &amp; Gold</option><option value="terracotta">Terracotta</option>
+<option value="lilac">Lilac</option><option value="mono">Minimal Mono</option></select></div>
+<div><label for="shape">Shape</label><select id="shape">
+<option value="tag">Classic tag (angled corner)</option><option value="rounded">Rounded rectangle</option>
+<option value="arch">Arch</option><option value="circle">Circle</option><option value="scallop">Scalloped edge</option></select></div>
+<div><label for="layout">Tags per sheet</label><select id="layout">
+<option value="6">6 large (2 × 3)</option><option value="8">8 (2 × 4)</option>
+<option value="12" selected>12 (3 × 4)</option><option value="18">18 small (3 × 6)</option></select></div>
+<div><label for="paper">Paper size</label><select id="paper">
+<option value="letter">US Letter</option><option value="a4">A4</option></select></div>
+<div><label for="font">Font style</label><select id="font">
+<option value="serif">Elegant serif</option><option value="script">Script</option>
+<option value="sans">Clean sans</option><option value="type">Typewriter</option></select></div>
+<div><label for="copies">Copies of each tag</label><input type="number" id="copies" value="1" min="1" max="12"></div>
+</div>
+<label class="check"><input type="checkbox" id="border" checked> Decorative inner border</label>
+<label class="check"><input type="checkbox" id="hole" checked> Hole guide for ribbon or string</label>
+<p id="count" aria-live="polite"></p>
+<canvas id="sheet" width="1275" height="1650"></canvas>
+<p>
+<button class="btn" id="btn-print" type="button">Print sheet</button>
+<button class="btn gold" id="btn-pdf" type="button">Download PDF</button>
+<button class="btn gold" id="btn-png" type="button">Download PNG</button>
+</p>
+<p>Downloads are free: one short ad opens first, then your download button activates.</p>
+</div>
+<div class="modal" id="gate" hidden role="dialog" aria-modal="true" aria-label="Download">
+<div class="modal-box"><h2>Your gift tags are ready</h2>
+<p>Step 1 opens a short ad in a new tab. Come back here and Step 2 will be active.</p>
+<button class="btn" id="gate-step1" type="button">Step 1: Open ad &amp; continue</button><br>
+<button class="btn gold disabled" id="gate-step2" type="button" disabled>Step 2: Download now</button><br>
+<button class="btn" id="gate-close" type="button" style="background:transparent;color:inherit">Cancel</button>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="assets/app.js"></script>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<h2>Why a printed tag beats a sticky label</h2>
+<p>A handwritten sticky note falls off in the gift bag. A proper tag tied with ribbon survives the journey and makes even a small present feel considered. With this maker you control every word: the recipient, who it is from, and a short message in your choice of six colour designs and five shapes, from classic angled tags to arches and scalloped circles.</p>
+<p>Families in the USA, Canada, Australia and the UK use sheets like these for birthday parties, wedding favours, baby showers, teacher thank-yous and market-stall packaging. US Letter is the default paper size; switch to A4 if that is what your printer holds.</p>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="cards">
+<div class="card"><h3>Birthday tags</h3><p>Bright designs for party favours and presents. <a href="birthday-gift-tags.html">Make birthday gift tags</a></p></div>
+<div class="card"><h3>Wedding tags</h3><p>Elegant blush, sage and navy for favours and gifts. <a href="wedding-gift-tags.html">Make wedding gift tags</a></p></div>
+<div class="card"><h3>All printable tags</h3><p>Blank, thank-you and baby-shower sheets too. <a href="printable-gift-tags.html">Browse printable gift tags</a></p></div>
+</div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="ad-slot" aria-label="Advertisement"></div>
+<div class="faq"><h2>Common questions</h2>
+<h3>What paper should I print gift tags on?</h3>
+<p>White card stock (200–300 gsm) gives tags a sturdy, shop-bought feel. Regular paper works too — glue the tag onto coloured card for extra strength.</p>
+<h3>How do I attach the tag to a gift?</h3>
+<p>Punch the hole guide with a standard hole punch, thread ribbon, twine or string through it, and tie it around the gift or gift bag handle.</p>
+<h3>Can I make tags with different names on one sheet?</h3>
+<p>Yes. Type one tag per line using To | From | Message, and every line becomes its own tag on the sheet.</p>
+<h3>Is it really free?</h3>
+<p>Yes — designing, printing and downloading your tags costs nothing. Downloads show one short ad first, which keeps the tool free.</p></div></main>
+<footer><div class="wrap">
+<a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a>
+<p>Tag &amp; Ribbon — free printable gift tags you design yourself. Print at home on card stock for the best finish.</p>
+</div></footer>
+<script src="assets/theme.js"></script>
+<script src="assets/ads.js"></script>
+</body></html>
